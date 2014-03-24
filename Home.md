@@ -11,6 +11,10 @@ Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 
+Empfehlenswerte Tools
+---------------------
+- [Genymotion Emulator](http://www.genymotion.com/)
+
 Tools für Git-Versionsverwaltung
 --------------------------------
 - SmartGit/Hg ([Windows, OS X, Linux](http://www.syntevo.com/smartgithg/index.html)) - kostenlos für private Nutzung
