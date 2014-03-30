@@ -10,6 +10,7 @@ Hausaufgaben
 ------------
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
+- [3. Tag (Einsatz eines ContentProviders)](wiki/Hausaufgabe-Tag-3)
 
 Empfehlenswerte Tools
 ---------------------
