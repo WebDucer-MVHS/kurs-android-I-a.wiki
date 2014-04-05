@@ -5,12 +5,17 @@ Theorie
 - [Oberflächenelemente](wiki/Oberfla%CC%88chenelemente)
 - [SQLite Datenbank unter Android](wiki/SQLite-Datenbanken-unter-Android)
 - [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
+- [Menüs](wiki/Menu%CC%88s)
+- [Listen](wiki/Listen)
+- [Date und Time Picker](wiki/Date-und-Time-Picker)
+- [Dialoge](wiki/Dialoge)
 
 Hausaufgaben
 ------------
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 - [3. Tag (Einsatz eines ContentProviders)](wiki/Hausaufgabe-Tag-3)
+- [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 
 Empfehlenswerte Tools
 ---------------------
