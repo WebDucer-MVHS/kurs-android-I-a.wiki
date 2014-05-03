@@ -10,6 +10,8 @@ Theorie
 - [Date und Time Picker](wiki/Date-und-Time-Picker)
 - [Dialoge](wiki/Dialoge)
 - [Hintergrundoperationen](wiki/Hintergrundoperationen)
+- [Perfomance Optimierunge](wiki/Perfomance-Optimierungen)
+- [Entwicker Tipps](wiki/Entwicklungstipps)
 
 Hausaufgaben
 ------------
@@ -18,6 +20,7 @@ Hausaufgaben
 - [3. Tag (Einsatz eines ContentProviders)](wiki/Hausaufgabe-Tag-3)
 - [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 - [5. Tag (Menü)](wiki/Hausaufgabe-Tag-5)
+- [6. Tag (Dialoge / Übersetzungen / Verbesserungen)](wiki/Hausaufgabe-Tag-6)
 
 Empfehlenswerte Tools
 ---------------------
