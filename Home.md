@@ -19,6 +19,8 @@ Hausaufgaben
 - [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 - [5. Tag (Menü)](wiki/Hausaufgabe-Tag-5)
 
+- [Android Lebenszyklus der Aktivity](Android Lebenszyklus der Aktivity.pdf)
+
 Empfehlenswerte Tools
 ---------------------
 - [Genymotion Emulator](http://www.genymotion.com/)
