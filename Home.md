@@ -1,6 +1,6 @@
 ## Theorie
 - [Projektstruktur](wiki/Projektstruktur)
-- [Oberflächenelemente](wiki/Oberfla%CC%88chenelemente)
+- [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
