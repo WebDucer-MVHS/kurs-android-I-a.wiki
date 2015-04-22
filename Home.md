@@ -3,6 +3,8 @@
 - [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
 - [SQLite Datenbank unter Android](wiki/SQLite-Datenbanken-unter-Android)
 - [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
+- [Menüs](wiki/Menu%CC%88s)
+- [Listen](wiki/Listen)
 
 - [Android Lebenszyklus der Aktivity](Android Lebenszyklus der Aktivity.pdf)
 
@@ -10,6 +12,7 @@
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 - [3. Tag (Einsatz eines ContentProviders)](wiki/Hausaufgabe-Tag-3)
+- [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
