@@ -5,6 +5,9 @@
 - [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
 - [Menüs](wiki/Menu%CC%88s)
 - [Listen](wiki/Listen)
+- [Hintergrundoperationen](wiki/Hintergrundoperationen)
+- [Date und Time Picker](wiki/Date-und-Time-Picker)
+- [Dialoge](wiki/Dialoge)
 
 - [Android Lebenszyklus der Aktivity](Android Lebenszyklus der Aktivity.pdf)
 
@@ -13,6 +16,7 @@
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 - [3. Tag (Einsatz eines ContentProviders)](wiki/Hausaufgabe-Tag-3)
 - [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
+- [5. Tag (Dialoge)](wiki/Hausaufgabe-Tag-5)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
