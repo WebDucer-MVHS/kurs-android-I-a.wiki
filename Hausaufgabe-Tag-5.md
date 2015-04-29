@@ -6,7 +6,6 @@
         - Löschen
         - Abbrechen
     - Auslesen und formatierte Ausgabe der Daten für den übermittelten Datensatz
-3. 
 
 ### Tipps
 - ProgressDialog kann auch ein Button beherbergen (sogar mehrere)
