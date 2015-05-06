@@ -15,7 +15,7 @@ Mögliche weitere Entwicklung
 - Übersetzung aller neuen Texte
 
 ### Lösung
-Lösung wird nach dem **10. Dezember 2014** online gestellt.
+Lösung wird nach dem **10. Juni 2015** online gestellt.
 
 
 ### Tipps
