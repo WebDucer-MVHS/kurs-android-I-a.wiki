@@ -1,9 +1,12 @@
 ## Theorie
 - [Projektstruktur](wiki/Projektstruktur)
 - [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
+- [SQLite Datenbank unter Android](wiki/SQLite-Datenbanken-unter-Android)
+- [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
+- [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
