@@ -1,3 +1,7 @@
+---
+#!!! Am 4. November findet kein Kurs statt (Ferien)
+---
+
 ## Theorie
 - [Projektstruktur](wiki/Projektstruktur)
 - [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
