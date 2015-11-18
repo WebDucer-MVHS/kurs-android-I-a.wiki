@@ -8,6 +8,8 @@
 - [Hintergrundoperationen](wiki/Hintergrundoperationen)
 - [Dialoge](wiki/Dialoge)
 - [Date und Time Picker](wiki/Date-und-Time-Picker)
+- [Perfomance Optimierunge](wiki/Perfomance-Optimierungen)
+- [Entwicker Tipps](wiki/Entwicklungstipps)
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
@@ -15,6 +17,7 @@
 - [3. Tag (Einsatz eines ContentProviders)](wiki/Hausaufgabe-Tag-3)
 - [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 - [5. Tag (Dialoge)](wiki/Hausaufgabe-Tag-5)
+- [6. Tag (Dialoge / Übersetzungen / Verbesserungen)](wiki/Hausaufgabe-Tag-6)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
