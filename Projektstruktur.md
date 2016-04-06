@@ -1,10 +1,11 @@
 ## Android-Projekt Ordnerstruktur
+![](ProjectView.png)
 
-### `src`
-Java-Quellcode der App (Activities, Business-Logik, usw.)
+### `app`
+Modul-Ordner (eine App oder Bibliothek).
 
-### `assets`
-Unverwaltete Ressourcen der App (Musik, eigene Bilder usw. - Ordnerstruktur ist dem Benutzer überlassen)
+### `build.gdadle`
+Build-Scripts für die App/Modul.
 
 ### `libs`
 Externe Bibliotheken (`JAR`Dateien, die in der App verwendet werden, z.B. Kompabilitätsbibliothek)
@@ -48,3 +49,6 @@ Datei für die Beschreibung der App. Diese enthält unter anderem Angaben, welch
 - usw.
 
 von der App bereitgestellt werden, und somit von Android angesteuert werden können.
+
+## Links
+- [Managing Projects Overview (Android Developer)](http://developer.android.com/tools/projects/index.html)
