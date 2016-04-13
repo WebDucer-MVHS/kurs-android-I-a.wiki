@@ -52,3 +52,4 @@ von der App bereitgestellt werden, und somit von Android angesteuert werden kön
 
 ## Links
 - [Managing Projects Overview (Android Developer)](http://developer.android.com/tools/projects/index.html)
+- [Using the Android Project View (Android Developer)](http://developer.android.com/sdk/installing/studio-androidview.html)
