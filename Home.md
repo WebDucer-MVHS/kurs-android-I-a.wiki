@@ -1,3 +1,10 @@
+## Theorie
+- [Projektstruktur](wiki/Projektstruktur)
+- [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
+
+## Hausaufgaben
+- [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
+
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
 
