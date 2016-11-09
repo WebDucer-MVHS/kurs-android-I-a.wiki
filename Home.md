@@ -5,6 +5,9 @@
 - [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
 - [Menüs](wiki/Menu%CC%88s)
 - [Listen](wiki/Listen)
+- [Hintergrundoperationen](wiki/Hintergrundoperationen)
+- [Dialoge](wiki/Dialoge)
+- [Date und Time Picker](wiki/Date-und-Time-Picker)
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
@@ -13,6 +16,7 @@
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
+- [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 
 ## Git
 - [Bitbucket: kostenlose Git-Repositories (auch private)](https://bitbucket.org/)
