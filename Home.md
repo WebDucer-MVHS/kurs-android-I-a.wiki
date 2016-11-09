@@ -13,10 +13,10 @@
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 - [3. Tag (Listen und Menüs)](wiki/Hausaufgabe-Tag-3)
+- [4. Tag (Export / Hintergrundoperationen)](wiki/Hausaufgabe-Tag-4)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
-- [4. Tag (Listen)](wiki/Hausaufgabe-Tag-4)
 
 ## Git
 - [Bitbucket: kostenlose Git-Repositories (auch private)](https://bitbucket.org/)
