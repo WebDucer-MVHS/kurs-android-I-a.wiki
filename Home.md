@@ -3,7 +3,7 @@
 - [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
 - [SQLite Datenbank unter Android](wiki/SQLite-Datenbanken-unter-Android)
 - [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
-- [Menüs](wiki/Menu%CC%88s)
+- [Menüs](wiki/Menü)
 - [Listen](wiki/Listen)
 - [Hintergrundoperationen](wiki/Hintergrundoperationen)
 - [Dialoge](wiki/Dialoge)
