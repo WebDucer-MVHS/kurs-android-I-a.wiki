@@ -14,6 +14,7 @@
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 - [3. Tag (Listen und Menüs)](wiki/Hausaufgabe-Tag-3)
 - [4. Tag (Export / Hintergrundoperationen)](wiki/Hausaufgabe-Tag-4)
+- [5. Tag (Dialoge)](wiki/Hausaufgabe-Tag-5)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
