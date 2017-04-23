@@ -3,11 +3,14 @@
 - [Oberflächenelemente](wiki/Oberfl%C3%A4chenelemente)
 - [SQLite Datenbank unter Android](wiki/SQLite-Datenbanken-unter-Android)
 - [Content Privider als API der App](wiki/Content-Provider-als-API-der-App)
+- [Menüs](wiki/Menü)
+- [Listen](wiki/Listen)
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
 - [2. Tag (Activity für die Bearbeitung)](wiki/Hausaufgabe-Tag-2)
 - [3. Tag (Content Provider)](wiki/Hausaufgabe-Tag-3)
+- [4. Tag (Content Provider / Listen)](wiki/Hausaufgabe-Tag-4)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
