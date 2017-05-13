@@ -15,8 +15,7 @@
 - [3. Tag (Content Provider)](wiki/Hausaufgabe-Tag-3)
 - [4. Tag (Content Provider / Listen)](wiki/Hausaufgabe-Tag-4)
 - [5. Tag (Export / Hintergrundoperationen)](wiki/Hausaufgabe-Tag-5)
-- [6. Tag (Dialoge)](wiki/Hausaufgabe-Tag-6)
-- [7. Tag (Datenbankmigration)](wiki/Hausaufgabe-Tag-7)
+- [6. Tag (Dialoge / Datenbankmigration)](wiki/Hausaufgabe-Tag-6)
 
 ## Empfehlenswerte Tools
 - [Genymotion Emulator](http://www.genymotion.com/)
