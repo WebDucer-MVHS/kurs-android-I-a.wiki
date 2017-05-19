@@ -8,6 +8,8 @@
 - [Hintergrundoperationen](wiki/Hintergrundoperationen)
 - [Dialoge](wiki/Dialoge)
 - [Date und Time Picker](wiki/Date-und-Time-Picker)
+- [Migration der Datenbank](wik/Migration-der-Datenbank)
+- [Testen](wiki/Unit-Tests)
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
