@@ -10,6 +10,15 @@
 - [Date und Time Picker](wiki/Date-und-Time-Picker)
 - [Migration der Datenbank](wiki/Migration-der-Datenbank)
 - [Testen](wiki/Unit-Tests)
+- [Binding](wiki/Binding)
+
+## Weiterführende Links
+
+- [Android Udacity Kurse](https://de.udacity.com/courses/android/)
+- [Podcast: Android Fragmented](http://fragmentedpodcast.com/)
+- [Podcast: Android Developer Backstage](http://androidbackstage.blogspot.de/)
+- [Youtube: Android Developer](https://www.youtube.com/user/androiddevelopers/playlists)
+
 
 ## Hausaufgaben
 - [1. Tag (Querformat-Layout)](wiki/Hausaufgabe-Tag-1)
